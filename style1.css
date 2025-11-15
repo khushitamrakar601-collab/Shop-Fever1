@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 'poppins',sans-serif;
+}
+body{
+display: flex;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+background-color: #444;
+background-color: #fff;
+}
+.container{
+    padding-left: 60px;
+  padding-top: 20px;
+    position: relative;
+    width:25vw;
+    height: 60vh;
+   background-color: #fff;
+   border-radius: 15px;
+   box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.3), 0 6px 20px 0 rgba(0, 0, 0, 0.3);
+   overflow: hidden;
+
+}
+.singin-singup{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 5;
+}
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 40%;
+    min-width: 238px;
+    padding: 0 10px;
+}
+.title{
+    font-size: 35px;
+    color: #ebad04;
+    margin-bottom: 10px;
+}
+.input-field{
+    width: 100%;
+    height: 50px;
+    background:#f0f0f0 ;
+    margin: 10px 0;
+    border: 2px solid #ebad04 ;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+.input-field i{
+     flex:1;
+     text-align:center ;
+     color: #666;
+     font-size: 18px;
+}
+.input-field input{
+    flex:5;
+    background: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 18px;
+    font-weight: 600;
+    color: #444;
+}
+.btn{
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    background: #907101;
+    color: #fff;
+    font-weight: 600;
+    margin: 10px 0;
+    text-transform: uppercase;
+    cursor:pointer;
+}
+.btn:hover{
+    background: #907101;
+}
+.social-text{
+    margin: 10px 0;
+    font-size: 16px;
+}
+.social-media{
+    display: flex;
+    justify-content: center;
+}
+.social-icon{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #444;
+    border: 1px solid #444;
+    border-radius: 50px;
+    margin: 0 5px;
+}
+a{
+    text-decoration: none;
+}
+.social-icon:hover{
+    color: #df4adf;
+    background-color: #df4adf;
+}
+.sing-in-singup h3 a{
+    
+    color: #fff;
+    width: 150%;
+   height: 50px;
+   background:#f0f0f0 ;
+   justify-content: center;
+   margin: 10px 0;
+    padding-left: 10px;
+   border: 2px solid #907101 ;
+   background-color: #907101;
+   text-align:center ;
+    font-size: 18px;
+   border-radius: 50px;
+   display: flex;
+   align-items: center;
+  
+}
